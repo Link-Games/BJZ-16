@@ -3,7 +3,7 @@ title: "65C816 Homebrew Computer"
 github: "https://github.com/Link-Games/BJZ-16"
 description: "I am making a homebrew 16 bit computer based on the WDC 65C816 CPU from the 80s. I am building it because I love 80s computers, and I want to dive into hardware design and assembly coding!"
 created_at: "2026-12-01"
-total_time: "36m"
+total_time: "48m"
 ---
 
 # December 1, 2026: Set up repository and KiCad
@@ -16,3 +16,12 @@ I set up Github repository and KiCad project and added 65xx cpu library to the p
 ![](https://fabricate.hackclub-assets.com/e8e3531bc9213669bd15f50198e6d7d98f8cc5910103e7d7f4bc0ac82b6d2ebb/image-png/image.png)
 
 **Total time spent: 36m**
+
+# December 1, 2026 (entry 2): Made clock generator
+<!-- fabricate:entry 4340 -->
+
+I created a clock generator that generates 2 opposite clock signals at half speed from a oscillator. I also get started on the data and address bus demultiplexer.
+
+![](https://fabricate.hackclub-assets.com/10898f792eb460ac07e314d199b50038f9dac336042b44616b048d2a66201a2a/image-png/image.png)
+
+**Total time spent: 12m**
