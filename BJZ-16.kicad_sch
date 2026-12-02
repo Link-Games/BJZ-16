@@ -1,5 +1,54 @@
-(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0")
-  (paper "A4")
-  (lib_symbols)
-  (symbol_instances)
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "99f4f762-c96e-4335-bf37-ec6c33fad139")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 104.775 120.65) (xy 104.775 135.255)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46b3bb22-d501-47ec-8b0b-5178e0f8f157")
+	)
+	(wire
+		(pts
+			(xy 170.18 120.65) (xy 104.775 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5712577b-de00-4d9f-8666-12b5ed1385f0")
+	)
+	(wire
+		(pts
+			(xy 170.18 76.835) (xy 170.18 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aceadc83-662a-4ac2-8e9d-ea30b8e6e13a")
+	)
+	(wire
+		(pts
+			(xy 111.76 76.835) (xy 170.18 76.835)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e07ed114-d9a1-4a60-8a36-e02e8d5ce6e6")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )
