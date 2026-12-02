@@ -1756,16 +1756,6 @@
 		)
 		(uuid "131869dc-7edb-4a4f-8728-9885bf3d2b9d")
 	)
-	(label "D1"
-		(at 83.185 111.125 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1cb63d2e-99ce-4df5-8ea5-8a53a83f5937")
-	)
 	(label "A8"
 		(at 83.185 85.725 0)
 		(effects
@@ -1775,16 +1765,6 @@
 			(justify left bottom)
 		)
 		(uuid "1fd37d0e-672b-4286-91dc-097e4fd6221d")
-	)
-	(label "D0"
-		(at 83.185 108.585 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2430512b-a271-4858-8226-9987738e31c6")
 	)
 	(label "A0"
 		(at 83.185 65.405 0)
@@ -1816,6 +1796,16 @@
 		)
 		(uuid "3db5a7ce-fb99-4f10-b8eb-5c8fdd2911e2")
 	)
+	(label "DA7"
+		(at 83.185 126.365 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f7b5b09-7d8e-4369-b41c-1b387180365f")
+	)
 	(label "A1"
 		(at 83.185 67.945 0)
 		(effects
@@ -1826,15 +1816,35 @@
 		)
 		(uuid "638ae12e-b5c8-47c6-8ddc-0901b96381e5")
 	)
-	(label "D6"
-		(at 83.185 123.825 0)
+	(label "DA2"
+		(at 83.185 113.665 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "6efdd7ea-dcb7-4362-a086-c585ce179e2d")
+		(uuid "6b00d41b-fa8c-4f78-a2f6-15003bae38af")
+	)
+	(label "DA0"
+		(at 83.185 108.585 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6e17d822-05e1-4dd4-a1ff-d2e2cb85cfa2")
+	)
+	(label "DA5"
+		(at 83.185 121.285 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "77041635-327f-4416-b091-4d4cd2014dc8")
 	)
 	(label "A6"
 		(at 83.185 80.645 0)
@@ -1856,15 +1866,25 @@
 		)
 		(uuid "7d36dc9c-958b-49bd-8796-6b651bd9e2cf")
 	)
-	(label "D7"
-		(at 83.185 126.365 0)
+	(label "DA4"
+		(at 83.185 118.745 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "7e7fcf9f-3e10-4c20-8d61-e385b71397f3")
+		(uuid "8384bb1d-c869-4101-8bae-ac18e33af87a")
+	)
+	(label "DA6"
+		(at 83.185 123.825 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "877f7edf-b4fd-437f-8907-7b28a9fe7671")
 	)
 	(label "A9"
 		(at 83.185 88.265 0)
@@ -1885,6 +1905,26 @@
 			(justify left bottom)
 		)
 		(uuid "b6608faf-5632-4999-80da-d7b60bc77782")
+	)
+	(label "DA3"
+		(at 83.185 116.205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c06330f8-3dfd-43e0-83e3-9f76fc1e01eb")
+	)
+	(label "DA1"
+		(at 83.185 111.125 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cb0e787a-6978-4194-a7d5-ed1f727bb123")
 	)
 	(label "A2"
 		(at 83.185 70.485 0)
@@ -1916,16 +1956,6 @@
 		)
 		(uuid "d6d7d471-0847-4846-acec-e9d588ef2202")
 	)
-	(label "D4"
-		(at 83.185 118.745 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d90a4f54-5d51-4f15-a305-90a6b1bc0a46")
-	)
 	(label "A11"
 		(at 83.185 93.345 0)
 		(effects
@@ -1945,36 +1975,6 @@
 			(justify left bottom)
 		)
 		(uuid "e24ded41-5799-4a9d-8a75-edd1a2c1f7be")
-	)
-	(label "D2"
-		(at 83.185 113.665 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e9279036-2218-4388-8ff1-0a2de0c5a4e7")
-	)
-	(label "D3"
-		(at 83.185 116.205 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ec91195c-4826-403e-aee8-3cf88283569f")
-	)
-	(label "D5"
-		(at 83.185 121.285 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f7aa479e-ff60-4d68-824b-2fcf483fd0eb")
 	)
 	(global_label "~{IRQ}"
 		(shape input)
