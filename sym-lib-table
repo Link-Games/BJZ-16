@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "WDC_65xx")(type "KiCad")(uri "${KIPRJMOD}/WDC_65xx.kicad_sym")(options "")(descr ""))
+)
