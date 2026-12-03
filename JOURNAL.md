@@ -3,7 +3,7 @@ title: "65C816 Homebrew Computer"
 github: "https://github.com/Link-Games/BJZ-16"
 description: "I am making a homebrew 16 bit computer based on the WDC 65C816 CPU from the 80s. I am building it because I love 80s computers, and I want to dive into hardware design and assembly coding!"
 created_at: "2026-12-01"
-total_time: "48m"
+total_time: "1h 6m"
 ---
 
 # December 1, 2026: Set up repository and KiCad
@@ -25,3 +25,11 @@ I created a clock generator that generates 2 opposite clock signals at half spee
 ![](https://fabricate.hackclub-assets.com/10898f792eb460ac07e314d199b50038f9dac336042b44616b048d2a66201a2a/image-png/image.png)
 
 **Total time spent: 12m**
+
+# December 2, 2026: Finished bus demultiplexer
+<!-- fabricate:entry 4465 -->
+
+I finished the bus demultiplexer that separates the data bus from the address bus on different parts of the clock cycle. I also used the extra flip flip to implement a clock divider to have 2 selectable frequencies.
+![](https://fabricate.hackclub-assets.com/af324b63717b953f8291be220b39d6eff21d1e68539e7d9b5e36acce6271385a/image-png/image.png)
+
+**Total time spent: 18m**
