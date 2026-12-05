@@ -3,7 +3,7 @@ title: "65C816 Homebrew Computer"
 github: "https://github.com/Link-Games/BJZ-16"
 description: "I am making a homebrew 16 bit computer based on the WDC 65C816 CPU from the 80s. I am building it because I love 80s computers, and I want to dive into hardware design and assembly coding!"
 created_at: "2026-12-01"
-total_time: "1h 12m"
+total_time: "1h 42m"
 ---
 
 # December 1, 2026: Set up repository and KiCad
@@ -42,3 +42,11 @@ I made an outline of what hardware my computer would use and planned what chips 
 ![](https://fabricate.hackclub-assets.com/22995a6711cdd89db4269a14c39dfb175bc2a8bac50d3af844772cd06bf09c6a/image-png/image.png)
 
 **Total time spent: 6m**
+
+# December 5, 2026: Early memory map design
+<!-- fabricate:entry 4800 -->
+
+I created a memory map that has all necessary items for a functioning computer. it has 44KB of ram on bank 0 for stack and direct page, 4KB of IO space for peripherals (PS/2, Serial, CF Card, interrupt controller, user port with space for more) and 16KB of ROM for vectors and simple boot ROM. 512KB of RAM is available from banks $01-$08 (High RAM). 512KB of ROM is available from banks $F8-$FF. I have not decided yet what I want to do with the banks in between, but they will probably be for expansion RAM and memory mapped expansion bus.
+![](https://fabricate.hackclub-assets.com/a733e5d3f04d67ebb02b1b0542fa91fa5d69fb565eaa1bc3055d13e662aea15d/image-png/image.png)
+
+**Total time spent: 30m**
