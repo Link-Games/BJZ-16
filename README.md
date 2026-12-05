@@ -22,3 +22,6 @@ Logic implemented with GAL22V10 chips<br>
 
 ## Credits
 [65xx KiCad Footprints](http://github.com/Alarm-Siren/6502-kicad-library)
+
+## AI Disclosure
+I used AI in this project to leadn CUPL, as I have zero experience.
