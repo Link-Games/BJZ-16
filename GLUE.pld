@@ -1,0 +1,21 @@
+Name       GLUEdec;
+Partno     1704010;
+Date       05/12/26;
+Revision   1;
+Designer   Benjamin Zdunich;
+Company    Zdunich Computers;
+Assembly   Motherboard;
+Location   Ux;
+Device     g22v10;
+
+/*Address pins. Address lines a11-a0 are not needed because Address is decoded from bits 12-15*/
+PIN [1..8] = [a23..a16];
+PIN [9..11] = [a15..a13];
+PIN [13] = [a12];
+
+
+PIN 14 = VPA;
+PIN 15 = VDA
+PIN 16 = PHI2;
+
+PIN 23 = !CS_RAM;
