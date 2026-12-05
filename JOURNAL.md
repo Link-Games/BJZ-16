@@ -3,7 +3,7 @@ title: "65C816 Homebrew Computer"
 github: "https://github.com/Link-Games/BJZ-16"
 description: "I am making a homebrew 16 bit computer based on the WDC 65C816 CPU from the 80s. I am building it because I love 80s computers, and I want to dive into hardware design and assembly coding!"
 created_at: "2026-12-01"
-total_time: "1h 42m"
+total_time: "1h 54m"
 ---
 
 # December 1, 2026: Set up repository and KiCad
@@ -50,3 +50,14 @@ I created a memory map that has all necessary items for a functioning computer. 
 ![](https://fabricate.hackclub-assets.com/a733e5d3f04d67ebb02b1b0542fa91fa5d69fb565eaa1bc3055d13e662aea15d/image-png/image.png)
 
 **Total time spent: 30m**
+
+# December 5, 2026 (entry 2): Started GAL decoding logic
+<!-- fabricate:entry 4809 -->
+
+I am planning on using GAL chips to control chip select lines, so i need to learn CUPL. I found 2 very useful Tutorials:
+https://pages.uoregon.edu/torrence/432/docs/CUPL.html
+https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf
+I started writing the HDL. I created the header and figured out what pins were needed to decode High RAM area.
+![](https://fabricate.hackclub-assets.com/d76168b99f778a1962216dccca73cc047454dc502c4ce01c13221d40e24f749f/image-png/image.png)
+
+**Total time spent: 12m**
