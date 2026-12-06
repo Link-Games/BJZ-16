@@ -9,13 +9,30 @@ Location   Ux;
 Device     g22v10;
 
 /*Address pins. Address lines a11-a0 are not needed because Address is decoded from bits 12-15*/
-PIN [1..8] = [a23..a16];
-PIN [9..11] = [a15..a13];
-PIN [13] = [a12];
+PIN 1 = a23;
+PIN 2 = a22;
+PIN 3 = a21;
+PIN 4 = a20;
+PIN 5 = a19;
+PIN 6 = a18;
+PIN 7 = a17;
+PIN 8 = a16;
+
+PIN 9 = a15;
+PIN 10 = a14;
+PIN 11 = a13;
+PIN 14 = a12;
 
 
-PIN 14 = VPA;
-PIN 15 = VDA
-PIN 16 = PHI2;
+PIN 15 = VPA;
+PIN 16 = VDA;
+PIN 17 = PHI2;
 
 PIN 23 = !CS_RAM;
+
+VALID_CYCLE = PHI2 & (VPA # VDA);
+
+BANK_01_07 = !a23 & !a22 & !a21 & !a20 & !a19 & (a18 # a17 # a16);
+BANK_08 = !a23 & !a22 & !a21 & !a20 & a18 & !a17 & !a16;
+
+CS_RAM = (BANK_01_07 # BANK_08) & VALID_CYCLE;
