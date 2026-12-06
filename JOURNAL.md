@@ -3,7 +3,7 @@ title: "65C816 Homebrew Computer"
 github: "https://github.com/Link-Games/BJZ-16"
 description: "I am making a homebrew 16 bit computer based on the WDC 65C816 CPU from the 80s. I am building it because I love 80s computers, and I want to dive into hardware design and assembly coding!"
 created_at: "2026-12-01"
-total_time: "4h 18m"
+total_time: "5h"
 ---
 
 # December 1, 2026: Set up repository and KiCad
@@ -78,3 +78,11 @@ I created a KiCad Schematic symbol for my specific address decoder and put it in
 ![](https://fabricate.hackclub-assets.com/97e3944f5a872f2ae501c020d94530a87ea54b65f8419fa6bb44bcd11e672c5f/image-png/image.png)
 
 **Total time spent: 18m**
+
+# December 6, 2026: Added Bank $00 RAM decoding
+<!-- fabricate:entry 4990 -->
+
+I finished doing the bank $00 RAM decoding for the first 44KB of RAM, which took quite a bit more parameters, so I had to move the RAM chip enable to a different pin on the GAL that allowed for more product terms. I also cleaned the code to make it easier to decode other chip enables. 
+![](https://fabricate.hackclub-assets.com/850cfcd8bc9b5cb9d5d516970fba4e1b88a30b27513901ba9231a3c8abc540e0/image-png/image.png)
+
+**Total time spent: 42m**
