@@ -3,7 +3,7 @@ title: "65C816 Homebrew Computer"
 github: "https://github.com/Link-Games/BJZ-16"
 description: "I am making a homebrew 16 bit computer based on the WDC 65C816 CPU from the 80s. I am building it because I love 80s computers, and I want to dive into hardware design and assembly coding!"
 created_at: "2026-12-01"
-total_time: "1h 54m"
+total_time: "3h"
 ---
 
 # December 1, 2026: Set up repository and KiCad
@@ -15,7 +15,7 @@ I set up Github repository and KiCad project and added 65xx cpu library to the p
 ![](https://fabricate.hackclub-assets.com/5e20f75ad6f790460c5687b6f3c8755d8adc2e8e86218533c439de2c132d5e02/image-png/image.png)
 ![](https://fabricate.hackclub-assets.com/e8e3531bc9213669bd15f50198e6d7d98f8cc5910103e7d7f4bc0ac82b6d2ebb/image-png/image.png)
 
-**Total time spent: 36m**
+**Total time spent: 1h**
 
 # December 1, 2026 (entry 2): Made clock generator
 <!-- fabricate:entry 4340 -->
@@ -24,7 +24,7 @@ I created a clock generator that generates 2 opposite clock signals at half spee
 
 ![](https://fabricate.hackclub-assets.com/10898f792eb460ac07e314d199b50038f9dac336042b44616b048d2a66201a2a/image-png/image.png)
 
-**Total time spent: 12m**
+**Total time spent: 18m**
 
 # December 2, 2026: Finished bus demultiplexer
 <!-- fabricate:entry 4465 -->
@@ -32,7 +32,7 @@ I created a clock generator that generates 2 opposite clock signals at half spee
 I finished the bus demultiplexer that separates the data bus from the address bus on different parts of the clock cycle. I also used the extra flip flip to implement a clock divider to have 2 selectable frequencies.
 ![](https://fabricate.hackclub-assets.com/af324b63717b953f8291be220b39d6eff21d1e68539e7d9b5e36acce6271385a/image-png/image.png)
 
-**Total time spent: 18m**
+**Total time spent: 30m**
 
 # December 3, 2026: Chose design outline
 <!-- fabricate:entry 4607 -->
@@ -41,7 +41,7 @@ I made an outline of what hardware my computer would use and planned what chips 
 
 ![](https://fabricate.hackclub-assets.com/22995a6711cdd89db4269a14c39dfb175bc2a8bac50d3af844772cd06bf09c6a/image-png/image.png)
 
-**Total time spent: 6m**
+**Total time spent: 12m**
 
 # December 5, 2026: Early memory map design
 <!-- fabricate:entry 4800 -->
@@ -49,7 +49,7 @@ I made an outline of what hardware my computer would use and planned what chips 
 I created a memory map that has all necessary items for a functioning computer. it has 44KB of ram on bank 0 for stack and direct page, 4KB of IO space for peripherals (PS/2, Serial, CF Card, interrupt controller, user port with space for more) and 16KB of ROM for vectors and simple boot ROM. 512KB of RAM is available from banks $01-$08 (High RAM). 512KB of ROM is available from banks $F8-$FF. I have not decided yet what I want to do with the banks in between, but they will probably be for expansion RAM and memory mapped expansion bus.
 ![](https://fabricate.hackclub-assets.com/a733e5d3f04d67ebb02b1b0542fa91fa5d69fb565eaa1bc3055d13e662aea15d/image-png/image.png)
 
-**Total time spent: 30m**
+**Total time spent: 48m**
 
 # December 5, 2026 (entry 2): Started GAL decoding logic
 <!-- fabricate:entry 4809 -->
