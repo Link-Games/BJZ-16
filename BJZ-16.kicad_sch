@@ -1515,7 +1515,7 @@
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "U"
-				(at 13.208 18.796 0)
+				(at 11.684 21.336 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1523,7 +1523,7 @@
 				)
 			)
 			(property "Value" "Bus Decoder"
-				(at 0 0 0)
+				(at 14.732 19.05 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1759,7 +1759,7 @@
 							)
 						)
 					)
-					(number "23"
+					(number "17"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1777,7 +1777,7 @@
 							)
 						)
 					)
-					(number "17"
+					(number "23"
 						(effects
 							(font
 								(size 1.27 1.27)

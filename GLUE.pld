@@ -26,13 +26,16 @@ PIN 14 = a12;
 
 PIN 15 = VPA;
 PIN 16 = VDA;
-PIN 17 = CLOCK;
+PIN 23 = CLOCK;
 
-PIN 23 = !CS_RAM;
+PIN 17 = !CS_RAM;
 
 VALID_CYCLE = CLOCK & (VPA # VDA);
 
+BANK_00 = !a23 & !a22 & !a21 & !a20 & !a19 & !a18 & !a17 & !a16;
 BANK_01_07 = !a23 & !a22 & !a21 & !a20 & !a19 & (a18 # a17 # a16);
-BANK_08 = !a23 & !a22 & !a21 & !a20 & a18 & !a17 & !a16;
+BANK_08 = !a23 & !a22 & !a21 & !a20 & a19 & !a18 & !a17 & !a16;
 
-CS_RAM = (BANK_01_07 # BANK_08) & VALID_CYCLE;
+LOW_RAM = (!a15 # (!a14 & (!a13 # !a12)));
+
+CS_RAM = (BANK_01_07 # BANK_08 # (BANK_00 & LOW_RAM)) & VALID_CYCLE;
