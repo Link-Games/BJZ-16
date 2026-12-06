@@ -3,7 +3,7 @@ title: "65C816 Homebrew Computer"
 github: "https://github.com/Link-Games/BJZ-16"
 description: "I am making a homebrew 16 bit computer based on the WDC 65C816 CPU from the 80s. I am building it because I love 80s computers, and I want to dive into hardware design and assembly coding!"
 created_at: "2026-12-01"
-total_time: "4h"
+total_time: "4h 18m"
 ---
 
 # December 1, 2026: Set up repository and KiCad
@@ -69,3 +69,12 @@ I implemented the GLUE logic for chip select for the RAM on banks $01-$08 (not f
 ![](https://fabricate.hackclub-assets.com/feff4c58a9436305f0e6312fdf9a3fe6e3438d4f0c777442343abee117a1c1e7/image-png/image.png)
 
 **Total time spent: 1h**
+
+# December 5, 2026 (entry 4): Added GAL to KiCad
+<!-- fabricate:entry 4839 -->
+
+I created a KiCad Schematic symbol for my specific address decoder and put it in the schematic and wired it up. I also fixed something in the HDL and reorganized the schematic into sections
+![](https://fabricate.hackclub-assets.com/d8e9c3060c6faeb975cf66d5dc4916352ee5ae03a1819184207aad3dbe33e561/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/97e3944f5a872f2ae501c020d94530a87ea54b65f8419fa6bb44bcd11e672c5f/image-png/image.png)
+
+**Total time spent: 18m**
