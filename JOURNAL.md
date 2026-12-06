@@ -3,7 +3,7 @@ title: "65C816 Homebrew Computer"
 github: "https://github.com/Link-Games/BJZ-16"
 description: "I am making a homebrew 16 bit computer based on the WDC 65C816 CPU from the 80s. I am building it because I love 80s computers, and I want to dive into hardware design and assembly coding!"
 created_at: "2026-12-01"
-total_time: "3h"
+total_time: "4h"
 ---
 
 # December 1, 2026: Set up repository and KiCad
@@ -61,3 +61,11 @@ I started writing the HDL. I created the header and figured out what pins were n
 ![](https://fabricate.hackclub-assets.com/d76168b99f778a1962216dccca73cc047454dc502c4ce01c13221d40e24f749f/image-png/image.png)
 
 **Total time spent: 12m**
+
+# December 5, 2026 (entry 3): RAM CS glue logic
+<!-- fabricate:entry 4835 -->
+
+I implemented the GLUE logic for chip select for the RAM on banks $01-$08 (not first 44KB of bank $00 yet) and I tested it in [Digital](https://github.com/hneemann/Digital), and it works perfectly!
+![](https://fabricate.hackclub-assets.com/feff4c58a9436305f0e6312fdf9a3fe6e3438d4f0c777442343abee117a1c1e7/image-png/image.png)
+
+**Total time spent: 1h**
