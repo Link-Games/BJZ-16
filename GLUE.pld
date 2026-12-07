@@ -29,7 +29,7 @@ PIN 17 = !CS_RAM; /* 14 Product Terms */
 
 
 
-
+PIN 21 = !CS_IO;
 PIN 22 = VDA; /* 10 Product Terms */
 PIN 23 = CLOCK; /* 8 Product Terms */
 
@@ -39,9 +39,12 @@ VALID_CYCLE = CLOCK & (VPA # VDA);
 BANK_00 = !a23 & !a22 & !a21 & !a20 & !a19 & !a18 & !a17 & !a16;
 BANK_01_07 = !a23 & !a22 & !a21 & !a20 & !a19 & (a18 # a17 # a16);
 BANK_08 = !a23 & !a22 & !a21 & !a20 & a19 & !a18 & !a17 & !a16;
+BANK_F8_FF = a23 & a22 & a21 & a20 & a19;
 
 LOW_RAM = !a15 # (!a14 & (!a13 # !a12));
 LOW_ROM = a15 & a14;
+IO = a15 & !a14 & a13 & a12;
 
 CS_RAM = (BANK_01_07 # BANK_08 # (BANK_00 & LOW_RAM)) & VALID_CYCLE;
-CS_ROM = BANK_00 & LOW_ROM & VALID_CYCLE;
+CS_ROM = (BANK_F8_FF # (BANK_00 & LOW_ROM)) & VALID_CYCLE;
+CS_IO = BANK_00 & IO & VALID_CYCLE;
