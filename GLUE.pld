@@ -1,5 +1,5 @@
 Name       GLUEdec;
-Partno     1704010;
+Partno     0000000;
 Date       05/12/26;
 Revision   1;
 Designer   Benjamin Zdunich;
@@ -17,18 +17,22 @@ PIN 5 = a19;
 PIN 6 = a18;
 PIN 7 = a17;
 PIN 8 = a16;
-
 PIN 9 = a15;
 PIN 10 = a14;
 PIN 11 = a13;
-PIN 14 = a12;
 
 
-PIN 15 = VPA;
-PIN 16 = VDA;
-PIN 23 = CLOCK;
+PIN 14 = a12; /* 8 Product Terms */
+PIN 15 = VPA; /* 10 Product Terms */
+PIN 16 = !CS_ROM; /* 12 Product Terms */
+PIN 17 = !CS_RAM; /* 14 Product Terms */
 
-PIN 17 = !CS_RAM;
+
+
+
+PIN 22 = VDA; /* 10 Product Terms */
+PIN 23 = CLOCK; /* 8 Product Terms */
+
 
 VALID_CYCLE = CLOCK & (VPA # VDA);
 
@@ -36,6 +40,8 @@ BANK_00 = !a23 & !a22 & !a21 & !a20 & !a19 & !a18 & !a17 & !a16;
 BANK_01_07 = !a23 & !a22 & !a21 & !a20 & !a19 & (a18 # a17 # a16);
 BANK_08 = !a23 & !a22 & !a21 & !a20 & a19 & !a18 & !a17 & !a16;
 
-LOW_RAM = (!a15 # (!a14 & (!a13 # !a12)));
+LOW_RAM = !a15 # (!a14 & (!a13 # !a12));
+LOW_ROM = a15 & a14;
 
 CS_RAM = (BANK_01_07 # BANK_08 # (BANK_00 & LOW_RAM)) & VALID_CYCLE;
+CS_ROM = BANK_00 & LOW_ROM & VALID_CYCLE;

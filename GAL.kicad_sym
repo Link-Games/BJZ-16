@@ -7,7 +7,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at 11.684 21.336 0)
+			(at 11.684 24.384 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15,7 +15,7 @@
 			)
 		)
 		(property "Value" "Bus Decoder"
-			(at 14.732 19.05 0)
+			(at 14.732 22.098 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -51,8 +51,8 @@
 		)
 		(symbol "Bus_Decoder_1_1"
 			(rectangle
-				(start 0 17.78)
-				(end 15.24 -19.05)
+				(start 0 20.32)
+				(end 15.24 -12.7)
 				(stroke
 					(width 0)
 					(type solid)
@@ -62,7 +62,7 @@
 				)
 			)
 			(pin input line
-				(at -2.54 6.35 0)
+				(at -2.54 17.78 0)
 				(length 2.54)
 				(name "A23"
 					(effects
@@ -80,7 +80,7 @@
 				)
 			)
 			(pin input line
-				(at -2.54 3.81 0)
+				(at -2.54 15.24 0)
 				(length 2.54)
 				(name "A22"
 					(effects
@@ -98,7 +98,7 @@
 				)
 			)
 			(pin input line
-				(at -2.54 1.27 0)
+				(at -2.54 12.7 0)
 				(length 2.54)
 				(name "A21"
 					(effects
@@ -116,7 +116,7 @@
 				)
 			)
 			(pin input line
-				(at -2.54 -1.27 0)
+				(at -2.54 10.16 0)
 				(length 2.54)
 				(name "A20"
 					(effects
@@ -134,7 +134,7 @@
 				)
 			)
 			(pin input line
-				(at -2.54 -3.81 0)
+				(at -2.54 7.62 0)
 				(length 2.54)
 				(name "A19"
 					(effects
@@ -152,7 +152,7 @@
 				)
 			)
 			(pin input line
-				(at -2.54 -6.35 0)
+				(at -2.54 5.08 0)
 				(length 2.54)
 				(name "A18"
 					(effects
@@ -170,7 +170,7 @@
 				)
 			)
 			(pin input line
-				(at -2.54 -8.89 0)
+				(at -2.54 2.54 0)
 				(length 2.54)
 				(name "A17"
 					(effects
@@ -188,7 +188,7 @@
 				)
 			)
 			(pin input line
-				(at -2.54 -11.43 0)
+				(at -2.54 0 0)
 				(length 2.54)
 				(name "A16"
 					(effects
@@ -205,8 +205,80 @@
 					)
 				)
 			)
+			(pin input line
+				(at -2.54 -2.54 0)
+				(length 2.54)
+				(name "A15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -2.54 -5.08 0)
+				(length 2.54)
+				(name "A14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -2.54 -7.62 0)
+				(length 2.54)
+				(name "A13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -2.54 -10.16 0)
+				(length 2.54)
+				(name "A12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin power_in line
-				(at 7.62 20.32 270)
+				(at 7.62 22.86 270)
 				(length 2.54)
 				(name "VCC"
 					(effects
@@ -224,7 +296,7 @@
 				)
 			)
 			(pin power_out line
-				(at 7.62 -21.59 90)
+				(at 7.62 -15.24 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -244,6 +316,24 @@
 			(pin output inverted
 				(at 17.78 10.16 180)
 				(length 2.54)
+				(name "~{CS_ROM}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at 17.78 7.62 180)
+				(length 2.54)
 				(name "~{CS_RAM}"
 					(effects
 						(font
@@ -260,7 +350,7 @@
 				)
 			)
 			(pin input clock
-				(at 17.78 5.08 180)
+				(at 17.78 2.54 180)
 				(length 2.54)
 				(name "CLOCK"
 					(effects
@@ -306,78 +396,6 @@
 					)
 				)
 				(number "15"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 17.78 -7.62 180)
-				(length 2.54)
-				(name "A12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "14"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 17.78 -10.16 180)
-				(length 2.54)
-				(name "A13"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 17.78 -12.7 180)
-				(length 2.54)
-				(name "A14"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 17.78 -15.24 180)
-				(length 2.54)
-				(name "A15"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "9"
 					(effects
 						(font
 							(size 1.27 1.27)
