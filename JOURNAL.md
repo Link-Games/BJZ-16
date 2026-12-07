@@ -3,7 +3,7 @@ title: "65C816 Homebrew Computer"
 github: "https://github.com/Link-Games/BJZ-16"
 description: "I am making a homebrew 16 bit computer based on the WDC 65C816 CPU from the 80s. I am building it because I love 80s computers, and I want to dive into hardware design and assembly coding!"
 created_at: "2026-12-01"
-total_time: "5h"
+total_time: "5h 48m"
 ---
 
 # December 1, 2026: Set up repository and KiCad
@@ -86,3 +86,13 @@ I finished doing the bank $00 RAM decoding for the first 44KB of RAM, which took
 ![](https://fabricate.hackclub-assets.com/850cfcd8bc9b5cb9d5d516970fba4e1b88a30b27513901ba9231a3c8abc540e0/image-png/image.png)
 
 **Total time spent: 42m**
+
+# December 6, 2026 (entry 2): Did ROM and IO CS decoding and chose ROM and RAM chips
+<!-- fabricate:entry 4994 -->
+
+I fully completed ROM and IO chip selection and started work on putting in the ram and rom chips. I also had to choose ROM and RAM chips that worked at my desired speed. I had to bump down CPU speed to 12mHz to be able to easily squeeze the RAM timing with 0 waitstates (still using normal ram chips). ROM and IO will need waitstates, so I will have to do that later.
+
+![](https://fabricate.hackclub-assets.com/54d109271d41d3e4633bb8798ce3588ab1d24d1fa44986aabb59c402c164e1e8/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/d5e65253fcf7a380eb6c212ce95de01e114f9140975fe00676d673320b107c99/image-png/image.png)
+
+**Total time spent: 48m**
