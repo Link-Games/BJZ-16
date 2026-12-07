@@ -2,7 +2,7 @@
 A WDC 65C816 based homebrew computer<br>
 ## Design
 ### Hardware:
-65C816 @ 14MHz<br>
+65C816 @ 12MHz<br>
 512KB SRAM expandable to 8MB with expansion card (IS61C5128AL-10TLI for now)<br>
 512KB ROM<br>
 16C550 Dual UART with FIFO buffer<br>
