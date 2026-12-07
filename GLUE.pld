@@ -5,7 +5,7 @@ Revision   1;
 Designer   Benjamin Zdunich;
 Company    Zdunich Computers;
 Assembly   Motherboard;
-Location   Ux;
+Location   U5;
 Device     g22v10;
 
 /*Address pins. Address lines a11-a0 are not needed because Address is decoded from bits 12-15*/

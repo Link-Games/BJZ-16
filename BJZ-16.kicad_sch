@@ -10809,7 +10809,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 99.695 176.53 0)
+		(at 99.695 181.61 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10818,7 +10818,7 @@
 		(fields_autoplaced yes)
 		(uuid "b9d9a77d-9b6f-4da7-9a91-208dbbb228d8")
 		(property "Reference" "#PWR017"
-			(at 99.695 180.34 0)
+			(at 99.695 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10827,7 +10827,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 99.695 172.085 0)
+			(at 99.695 177.165 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10835,7 +10835,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.695 176.53 0)
+			(at 99.695 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10844,7 +10844,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.695 176.53 0)
+			(at 99.695 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10853,7 +10853,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 99.695 176.53 0)
+			(at 99.695 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
