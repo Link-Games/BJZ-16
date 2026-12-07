@@ -14,7 +14,7 @@ Logic implemented with GAL22V10 chips<br>
 
 ### Memory Map
 
-| Offset | Bank `$00` | Bank `$01`–`$08` | Bank `$`–`$` | Bank `$`–`$` | Bank `$F8`–`$aaaFFaaa` |
+| Offset | Bank `$00` | Bank `$01`–`$08` | Bank `$`–`$` | Bank `$`–`$` | Bank `$F8`–`$FF` |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **`$0000`–`$AFFF`** | Low RAM (shadowed) (44KB) | High RAM (512KB) | expansion ram | expansion bus | ROM (512KB) |
 | **`$B000`–`$BFFF`** | Integrated IO (4KB) | (cont.) |  |  | (cont.) |
