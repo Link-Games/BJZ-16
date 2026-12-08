@@ -3,7 +3,7 @@ title: "65C816 Homebrew Computer"
 github: "https://github.com/Link-Games/BJZ-16"
 description: "I am making a homebrew 16 bit computer based on the WDC 65C816 CPU from the 80s. I am building it because I love 80s computers, and I want to dive into hardware design and assembly coding!"
 created_at: "2026-12-01"
-total_time: "7h"
+total_time: "7h 18m"
 ---
 
 # December 1, 2026: Set up repository and KiCad
@@ -113,3 +113,11 @@ With a bit of help from 256ByteRam on the usagi electric discord server, we opti
 ![](https://fabricate.hackclub-assets.com/52f6bc2cf5339527d6a3e50396222887d9ba425f5b67fa0d647193d1f060fe6e/image-png/Waitstate%20Generator.png)
 
 **Total time spent: 30m**
+
+# December 7, 2026 (entry 2): Put waitstate generator into KiCad
+<!-- fabricate:entry 5150 -->
+
+After adding an open collector output on the ready signal of the waitstate generator so other peripherals can pull it low (CPU, expansion cards etc), I put it into kicad.
+![](https://fabricate.hackclub-assets.com/072bab5b7ef153636a5be98d9ee9c96871c86f723552ed107817e5ecd36b0543/image-png/image.png)
+
+**Total time spent: 18m**
