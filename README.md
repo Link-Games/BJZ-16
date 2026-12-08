@@ -21,7 +21,7 @@ Logic implemented with GAL22V10 chips<br>
 | **`$C000`–`$FFFF`** | Boot ROM (shadowed) (16KB) | (cont.) |  |  | (cont.) |
 
 ## Credits
-[65xx KiCad Footprints](http://github.com/Alarm-Siren/6502-kicad-library)
+[65xx KiCad Footprints](http://github.com/Alarm-Siren/6502-kicad-library)<br>
 Thanks to 256ByteRam over on the [Usagi Electric Discord](discord.gg/p7UsfHD) for helping with optimizing the waitstate generator
 
 ## AI Disclosure
