@@ -3,7 +3,7 @@ title: "65C816 Homebrew Computer"
 github: "https://github.com/Link-Games/BJZ-16"
 description: "I am making a homebrew 16 bit computer based on the WDC 65C816 CPU from the 80s. I am building it because I love 80s computers, and I want to dive into hardware design and assembly coding!"
 created_at: "2026-12-01"
-total_time: "5h 48m"
+total_time: "6h 30m"
 ---
 
 # December 1, 2026: Set up repository and KiCad
@@ -96,3 +96,12 @@ I fully completed ROM and IO chip selection and started work on putting in the r
 ![](https://fabricate.hackclub-assets.com/d5e65253fcf7a380eb6c212ce95de01e114f9140975fe00676d673320b107c99/image-png/image.png)
 
 **Total time spent: 48m**
+
+# December 6, 2026 (entry 3): Created Waitstate generator
+<!-- fabricate:entry 5002 -->
+
+I need waitstates for the ROM and IO because they can not deliver the data fast enough for 1 clock cycle at 12mHz. I have designed a waitstate generator that pauses the CPU for either 1 or 2 or 3 clock cycles. It is a pretty simple design and it was cobbled together, so hopefully it works.
+
+![](https://fabricate.hackclub-assets.com/abcbb2a45eb29cc9d88c73853d58842be17c799ed726d1f2ca90cb454227eb47/image-png/image.png)
+
+**Total time spent: 42m**
