@@ -22,6 +22,7 @@ Logic implemented with GAL22V10 chips<br>
 
 ## Credits
 [65xx KiCad Footprints](http://github.com/Alarm-Siren/6502-kicad-library)
+Thanks to 256ByteRam over on the [Usagi Electric Discord](discord.gg/p7UsfHD) for helping with optimizing the waitstate generator
 
 ## AI Disclosure
 I used AI in this project to learn CUPL, as I have zero experience. AI did not write the code for me. I used it as a learning resource, as I found it hard to find details on this language, because it is outdated.
