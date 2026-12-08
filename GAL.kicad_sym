@@ -314,7 +314,25 @@
 				)
 			)
 			(pin output inverted
-				(at 17.78 10.16 180)
+				(at 17.78 11.43 180)
+				(length 2.54)
+				(name "~{CS_IO}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at 17.78 8.89 180)
 				(length 2.54)
 				(name "~{CS_ROM}"
 					(effects
@@ -332,7 +350,7 @@
 				)
 			)
 			(pin output inverted
-				(at 17.78 7.62 180)
+				(at 17.78 6.35 180)
 				(length 2.54)
 				(name "~{CS_RAM}"
 					(effects
@@ -350,7 +368,7 @@
 				)
 			)
 			(pin input clock
-				(at 17.78 2.54 180)
+				(at 17.78 1.27 180)
 				(length 2.54)
 				(name "CLOCK"
 					(effects
@@ -368,7 +386,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 0 180)
+				(at 17.78 -1.27 180)
 				(length 2.54)
 				(name "VDA"
 					(effects
@@ -377,7 +395,7 @@
 						)
 					)
 				)
-				(number "16"
+				(number "22"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -386,7 +404,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 -2.54 180)
+				(at 17.78 -3.81 180)
 				(length 2.54)
 				(name "VPA"
 					(effects
